@@ -38,8 +38,8 @@ Keine Passwörter oder Schlüssel in dieses Repository einchecken.
 | CPU / RAM | 2 Kerne / 1024 MB | 1 Kern / 512 MB |
 | Disk | 8 GB | 10 GB |
 
-1. **Backup-LXC:** `apt update && apt install -y git`, `git clone https://github.com/Vladososina/technova-backup.git && cd technova-backup`, `bash scripts/setup-backup-target.sh`. IP notieren.
-2. **Web-LXC:** `apt update && apt install -y git`, `git clone https://github.com/Vladososina/technova-backup.git && cd technova-backup`, `bash scripts/setup-web.sh <IP-Backup-LXC>`. Den angezeigten Befehl im Backup-LXC ausführen. restic-Passwort festlegen und im Passwortmanager ablegen.
+1. **Backup-LXC:** `apt update && apt install -y git`, `git clone https://github.com/yevhensaarian/technova-backup.git && cd technova-backup`, `bash scripts/setup-backup-target.sh`. IP notieren.
+2. **Web-LXC:** `apt update && apt install -y git`, `git clone https://github.com/yevhensaarian/technova-backup.git && cd technova-backup`, `bash scripts/setup-web.sh <IP-Backup-LXC>`. Den angezeigten Befehl im Backup-LXC ausführen. restic-Passwort festlegen und im Passwortmanager ablegen.
 3. Kontrolle: `systemctl list-timers restic-backup.timer`, `journalctl -u restic-backup -n 30`, `restic-status.sh`.
 
 ## Notfall: Wiederherstellung
@@ -51,7 +51,7 @@ Keine Passwörter oder Schlüssel in dieses Repository einchecken.
 | 0 | Startzeit notieren | |
 | 1 | Neuen LXC wie oben anlegen (Debian 13, nesting, v0062 + zugang) und starten | |
 | 2 | In der Konsole als root: `apt update && apt install -y curl` | |
-| 3 | `curl -fsSLO https://raw.githubusercontent.com/Vladososina/technova-backup/main/scripts/restore.sh` | |
+| 3 | `curl -fsSLO https://raw.githubusercontent.com/yevhensaarian/technova-backup/main/scripts/restore.sh` | |
 | 4 | `bash restore.sh <IP-Backup-LXC>` | |
 | 5 | Angezeigten `echo 'restrict ssh-ed25519 …'`-Befehl im Backup-LXC ausführen, Enter drücken | |
 | 6 | restic-Passwort eingeben | |
