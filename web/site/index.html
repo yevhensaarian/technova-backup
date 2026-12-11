@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TechNova GmbH – Micro-Cloud</title>
+  <style>
+    :root { --bg:#0f172a; --card:#1e293b; --text:#e2e8f0; --muted:#94a3b8; --accent:#38bdf8; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+    header { padding:5rem 1.5rem 3rem; text-align:center; }
+    h1 { font-size:clamp(2rem,5vw,3.2rem); margin:0 0 .5rem; }
+    h1 span { color:var(--accent); }
+    .lead { color:var(--muted); max-width:40rem; margin:0 auto 2rem; font-size:1.15rem; }
+    .btn { display:inline-block; padding:.8rem 1.6rem; border-radius:.5rem; background:var(--accent); color:#0f172a; font-weight:600; text-decoration:none; }
+    main { max-width:60rem; margin:0 auto; padding:0 1.5rem 4rem; display:grid; gap:1.2rem; grid-template-columns:repeat(auto-fit,minmax(15rem,1fr)); }
+    .card { background:var(--card); padding:1.5rem; border-radius:.75rem; }
+    .card h2 { margin-top:0; font-size:1.15rem; color:var(--accent); }
+    footer { text-align:center; color:var(--muted); font-size:.85rem; padding:2rem 1rem; border-top:1px solid #334155; }
+    code { background:#334155; padding:.1rem .35rem; border-radius:.25rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Tech<span>Nova</span> Micro-Cloud</h1>
+    <p class="lead">Zuverlässige Cloud-Dienste für den Mittelstand – gehostet, gesichert und jederzeit wiederherstellbar.</p>
+    <a class="btn" href="#leistungen">Unsere Leistungen</a>
+  </header>
+  <main id="leistungen">
+    <section class="card">
+      <h2>Webhosting</h2>
+      <p>Container-basierte Webauftritte auf Proxmox mit LXC und Docker.</p>
+    </section>
+    <section class="card">
+      <h2>Datensicherung</h2>
+      <p>Automatische, verschlüsselte Sicherung mit restic – mindestens eine Sicherung pro Tag.</p>
+    </section>
+    <section class="card">
+      <h2>Wiederherstellung</h2>
+      <p>Dokumentierter Restore-Prozess: Wiederanlauf in unter 60 Minuten.</p>
+    </section>
+  </main>
+  <footer>
+    <!-- Diese Zeile vor dem Restore-Test ändern, um den wiederhergestellten Stand zu erkennen -->
+    <p>Inhaltsstand: <code>v1</code> · Projekt Lernfeld 10 · 12ITS</p>
+  </footer>
+</body>
+</html>
